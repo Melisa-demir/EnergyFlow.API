@@ -1,0 +1,7 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/EnergyFlow.API/obj
+/.vs
+/EnergyFlow.API/bin/Debug/net8.0
