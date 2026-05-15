@@ -1,0 +1,38 @@
+# EnergyFlow Analytics Platform
+
+Real-time energy market data processing platform built with ASP.NET Core.
+
+## Technologies
+
+- ASP.NET Core Web API
+- Entity Framework Core
+- SQL Server
+- RabbitMQ
+- SignalR
+- Background Services
+- Docker
+
+## Features
+
+- Real-time energy market data simulation
+- RabbitMQ message queue integration
+- SignalR live data streaming
+- Background worker services
+- ETL-like data processing pipeline
+- RESTful API architecture
+
+## Architecture
+
+External API Service
+↓
+Background Worker
+↓
+RabbitMQ Producer
+↓
+RabbitMQ Queue
+↓
+RabbitMQ Consumer
+↓
+SignalR Hub
+↓
+Frontend Client
